@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T18:28:04Z",
+  "generatedAt": "2026-12-15T19:20:48Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -111,11 +111,11 @@
       "appName": "SHK Werkstatt",
       "externalID": "6804749223",
       "bundleOrPackageID": "de.kamilunavo.servicecheck",
-      "version": null,
+      "version": "1.0",
       "build": "8",
-      "rawState": "VALID",
-      "state": "internalTest",
-      "updatedAt": "2026-10-31T15:38:15-07:00",
+      "rawState": "READY_FOR_SALE",
+      "state": "live",
+      "updatedAt": "2026-08-24T09:08:15-07:00",
       "detail": "COMPLETE · APPROVED",
       "review": {
         "submissionID": "5ae9147d-4dfd-47c6-8c0a-3894c4a1a94d",
