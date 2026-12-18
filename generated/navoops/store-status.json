@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T22:20:06Z",
+  "generatedAt": "2026-12-18T23:19:55Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -66,8 +66,20 @@
       "rawState": "REJECTED",
       "state": "rejected",
       "updatedAt": "2026-10-30T16:50:40-07:00",
-      "detail": "REJECTED",
-      "review": null
+      "detail": "UNRESOLVED_ISSUES · REJECTED",
+      "review": {
+        "submissionID": "c7e81c0f-c847-416c-ae86-340ef34605e7",
+        "submissionState": "UNRESOLVED_ISSUES",
+        "itemStates": [
+          "REJECTED"
+        ],
+        "submittedAt": "2026-11-10T10:38:36.439Z",
+        "track": null,
+        "lifecycleState": null,
+        "reason": null,
+        "reasonAvailability": "consoleOnly",
+        "consoleURL": "https://appstoreconnect.apple.com/apps/6806743167"
+      }
     },
     {
       "provider": "apple",
@@ -176,11 +188,11 @@
       "appName": "Rising Steps: Inselabenteuer",
       "externalID": "6819872415",
       "bundleOrPackageID": "com.kamilunavo.risingsteps",
-      "version": null,
+      "version": "1.2.0",
       "build": "10",
-      "rawState": "VALID",
-      "state": "internalTest",
-      "updatedAt": "2026-10-31T12:36:54-07:00",
+      "rawState": "READY_FOR_SALE",
+      "state": "live",
+      "updatedAt": "2026-10-30T16:47:02-07:00",
       "detail": "COMPLETE · APPROVED",
       "review": {
         "submissionID": "34272003-1382-416b-9528-1f1b44249b79",
