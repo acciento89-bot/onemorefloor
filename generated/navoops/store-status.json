@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T14:19:47Z",
+  "generatedAt": "2026-12-19T15:20:01Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -11,7 +11,7 @@
       "externalID": "6827674565",
       "bundleOrPackageID": "com.kamilunavo.duocompare",
       "version": "1.1.0",
-      "build": "4",
+      "build": null,
       "rawState": "REJECTED",
       "state": "rejected",
       "updatedAt": "2026-10-27T10:56:32-07:00",
@@ -154,21 +154,8 @@
       "rawState": "REJECTED",
       "state": "rejected",
       "updatedAt": "2026-08-22T06:43:53-07:00",
-      "detail": "UNRESOLVED_ISSUES · READY_FOR_REVIEW, REJECTED",
-      "review": {
-        "submissionID": "a78428f9-a7f8-4c6d-a8e4-2f21b607d7d2",
-        "submissionState": "UNRESOLVED_ISSUES",
-        "itemStates": [
-          "READY_FOR_REVIEW",
-          "REJECTED"
-        ],
-        "submittedAt": "2026-09-14T16:46:08.709Z",
-        "track": null,
-        "lifecycleState": null,
-        "reason": null,
-        "reasonAvailability": "consoleOnly",
-        "consoleURL": "https://appstoreconnect.apple.com/apps/6804225589"
-      }
+      "detail": "REJECTED",
+      "review": null
     },
     {
       "provider": "apple",
@@ -429,7 +416,7 @@
       "externalID": "6806348774",
       "bundleOrPackageID": "de.kamilunavo.arbeitsklar",
       "version": "1.2.0",
-      "build": "6",
+      "build": null,
       "rawState": "READY_FOR_SALE",
       "state": "live",
       "updatedAt": "2026-10-30T14:30:33-07:00",
