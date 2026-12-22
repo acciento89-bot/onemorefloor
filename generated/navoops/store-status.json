@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T08:23:53Z",
+  "generatedAt": "2026-12-22T09:21:31Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -404,7 +404,7 @@
       "externalID": "6807486805",
       "bundleOrPackageID": "de.kamilunavo.rapportai",
       "version": "1.3.0",
-      "build": null,
+      "build": "12",
       "rawState": "READY_FOR_SALE",
       "state": "live",
       "updatedAt": "2026-10-30T13:58:30-07:00",
