@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T14:21:41Z",
+  "generatedAt": "2026-12-23T15:20:39Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -479,7 +479,7 @@
       "externalID": "6800781224",
       "bundleOrPackageID": "de.kamilunavo.zweicheck",
       "version": "1.2.0",
-      "build": null,
+      "build": "15",
       "rawState": "READY_FOR_SALE",
       "state": "live",
       "updatedAt": "2026-10-30T14:12:01-07:00",
