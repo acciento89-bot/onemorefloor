@@ -1,10 +1,23 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T14:20:07Z",
+  "generatedAt": "2026-12-26T15:20:02Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
   "apps": [
+    {
+      "provider": "apple",
+      "appName": "FLUTKERN",
+      "externalID": "6852444585",
+      "bundleOrPackageID": "com.flutkern.salzriff",
+      "version": "1.0.0",
+      "build": "66",
+      "rawState": "PREPARE_FOR_SUBMISSION",
+      "state": "development",
+      "updatedAt": "2026-12-26T06:21:57-08:00",
+      "detail": "PREPARE_FOR_SUBMISSION",
+      "review": null
+    },
     {
       "provider": "apple",
       "appName": "DuoCompare – Vote Battles",
