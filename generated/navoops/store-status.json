@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T20:20:39Z",
+  "generatedAt": "2026-12-28T21:20:33Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -515,8 +515,20 @@
       "rawState": "PREPARE_FOR_SUBMISSION",
       "state": "development",
       "updatedAt": "2026-12-28T01:39:44-08:00",
-      "detail": "PREPARE_FOR_SUBMISSION",
-      "review": null
+      "detail": "COMPLETE · APPROVED",
+      "review": {
+        "submissionID": "06c61b45-d515-41b6-9dca-e2051767b506",
+        "submissionState": "COMPLETE",
+        "itemStates": [
+          "APPROVED"
+        ],
+        "submittedAt": "2026-10-26T04:21:28.745Z",
+        "track": null,
+        "lifecycleState": null,
+        "reason": null,
+        "reasonAvailability": "consoleOnly",
+        "consoleURL": "https://appstoreconnect.apple.com/apps/6826929964"
+      }
     },
     {
       "provider": "apple",
