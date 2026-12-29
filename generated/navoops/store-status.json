@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T05:28:44Z",
+  "generatedAt": "2026-12-29T06:28:35Z",
   "sourceRepository": "acciento89-bot/onemorefloor",
   "appleAvailable": true,
   "googleAvailable": false,
@@ -12,15 +12,16 @@
       "bundleOrPackageID": "de.kamilunavo.familyprototype",
       "version": "0.1.0",
       "build": "11",
-      "rawState": "IN_REVIEW",
-      "state": "review",
+      "rawState": "REJECTED",
+      "state": "rejected",
       "updatedAt": "2026-08-19T04:59:27-07:00",
-      "detail": "WAITING_FOR_REVIEW · READY_FOR_REVIEW",
+      "detail": "UNRESOLVED_ISSUES · READY_FOR_REVIEW, REJECTED",
       "review": {
         "submissionID": "3b4e487e-d776-471e-abff-0fae824a72cd",
-        "submissionState": "WAITING_FOR_REVIEW",
+        "submissionState": "UNRESOLVED_ISSUES",
         "itemStates": [
-          "READY_FOR_REVIEW"
+          "READY_FOR_REVIEW",
+          "REJECTED"
         ],
         "submittedAt": "2026-09-14T11:28:35.489Z",
         "track": null,
